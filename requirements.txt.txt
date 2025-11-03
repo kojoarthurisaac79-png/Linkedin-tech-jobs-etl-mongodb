@@ -1,0 +1,18 @@
+pandas
+numpy
+pymongo
+regex
+
+
+1.Pandas
+For reading the CSV file, cleaning data, transformations.
+
+2.Numpy
+To handle missing values, numerical operations.
+
+3.Pymongo
+To connect and load data into MongoDB.
+
+4.Regex
+To clean text and extract patterns during transformations.
+
